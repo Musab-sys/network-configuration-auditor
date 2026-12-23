@@ -1,0 +1,5 @@
+[
+  {"name":"R1","host":"192.168.232.10","port":22,"username":"audit","password_env":"AUDIT_PASSWORD","unused_ports":[]},
+  {"name":"SW1","host":"192.168.232.10","port":2221,"username":"audit","password_env":"AUDIT_PASSWORD","unused_ports":["Ethernet0/2","Ethernet0/3","Ethernet1/0","Ethernet1/1","Ethernet1/2","Ethernet1/3","Ethernet2/0","Ethernet2/1","Ethernet2/2","Ethernet2/3","Ethernet3/0","Ethernet3/1","Ethernet3/2","Ethernet3/3"]},
+  {"name":"SW2","host":"192.168.232.10","port":2222,"username":"audit","password_env":"AUDIT_PASSWORD","unused_ports":["Ethernet0/2","Ethernet0/3","Ethernet1/0","Ethernet1/1","Ethernet1/2","Ethernet1/3","Ethernet2/0","Ethernet2/1","Ethernet2/2","Ethernet2/3","Ethernet3/0","Ethernet3/1","Ethernet3/2","Ethernet3/3"]}
+]

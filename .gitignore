@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+reports/
+inventory.json
+.env
+local-credentials.json
+known_hosts.local
+gns3/project-files/
+*.gns3project
+local-*.json
