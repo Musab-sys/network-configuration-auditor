@@ -1,6 +1,6 @@
 # Network Configuration Auditor
 
-A read-only security audit for Cisco IOS devices. This portfolio project retrieves running configurations over SSH, applies ten explicit security checks, and produces a JSON report with severity, status, reasoning and corrective suggestions.
+A read-only security audit for Cisco IOS devices. This project retrieves running configurations over SSH, applies ten explicit security checks, and produces a JSON report with severity, status, reasoning and corrective suggestions.
 
 ## Quick start on Windows
 
